@@ -1,0 +1,37 @@
+# Abrir o Docker Desktop e manter a janela aberta.
+
+# Abrir o terminal ou prompt de comando e crar a imagem Docker com o comando abaixo:
+
+docker build -t dbt-image:projetodsa .
+
+# Criar o container:
+
+docker run -dit --name dsa-dbt-projetodsa -p 8080:8080 -p 3333:3333 -v ./dsa:/dsa dbt-image:projetodsa
+
+NOTA: No Windows deve-se substituir ./dsa pelo caminho completo da pasta, por exemplo: C:\DSA\projetodsa
+
+# Criar um projeto DBT:
+
+dbt init projetodsa
+
+# Configurar as variáveis.
+
+# Dentro da pasta do projeto, executar o comando abaixo para efetuar o Debug e testar a configuração:
+
+dbt debug
+
+# Deploy dos modelos (na pasta do projeto):
+
+dbt run 
+
+# Limpar e recriar os modelos (na pasta do projeto):
+
+dbt run --full-refresh
+
+# Target em produção (na pasta do projeto):
+
+dbt run --target prod
+
+
+
+

@@ -1,0 +1,15 @@
+
+# Acessar o Snowflake acessando o link abaixo:
+
+https://signup.snowflake.com/
+
+# Criar banco de dados e schema no Snowflake.
+
+# Preencher as variáveis abaixo com os dados de acesso. 
+
+role = 'ACCOUNTADMIN';
+warehouse = 'COMPUTE_WH';
+database = 'DSA_DATABASE';
+schema = 'DSA_SCHEMA';
+username = 'usuario_snowflake'; 
+password = 'senha_snowflake'; 

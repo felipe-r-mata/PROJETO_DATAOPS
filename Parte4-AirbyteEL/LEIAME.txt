@@ -1,0 +1,7 @@
+# Acessar o Airbyte local pelo navegador.
+
+# Criar fonte, destino e conexão.
+
+# Executar o processo EL (Extração e Carga).
+
+# O processo T (Transformação) será feito com dbt sendo executado no Snowflake.
