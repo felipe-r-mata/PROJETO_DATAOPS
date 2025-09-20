@@ -41,24 +41,26 @@ A solução foi desenvolvida em ambiente local utilizando **Docker** e integra d
 
 O projeto foi organizado da seguinte forma:
 
-PROJETO_DATAOPS/
-├── Parte1-AirbyteLocal/ # Configuração do Airbyte em ambiente local
-├── Parte2-FontePostgreSQL/ # Banco transacional PostgreSQL (com Docker)
-├── Parte3-DestinoSnowflake/ # Conexão com o Snowflake (Staging)
-├── Parte4-AirbyteEL/ # Fluxos de extração e carga (Airbyte)
-├── Parte5-dbt/ # Transformações, modelos e testes (dbt)
-│ ├── analyses/
-│ ├── logs/
-│ ├── macros/
-│ ├── models/
-│ ├── seeds/
-│ ├── snapshots/
-│ ├── tests/
-│ ├── dbt_project.yml
-│ └── README.md
-├── Dockerfile # Configuração Docker
-├── LEIAME.txt
-└── Arquitetura-Solucao.png # Arquitetura do projeto
+- PROJETO_DATAOPS/
+- ├── Parte1-AirbyteLocal/ # Configuração do Airbyte em ambiente local
+- ├── Parte2-FontePostgreSQL/ # Banco transacional PostgreSQL (com Docker)
+- ├── Parte3-DestinoSnowflake/ # Conexão com o Snowflake (Staging)
+- ├── Parte4-AirbyteEL/ # Fluxos de extração e carga (Airbyte)
+- ├── Parte5-dbt/ # Transformações, modelos e testes (dbt)
+- │ ├── arquivos/ # Arquivos com linhagem de dados do DW
+- │ ├── dsa/
+- │ │ ├── logs/
+- │ │ ├── projetodsa/
+- │ │ │ ├── analyses/
+- │ │ │ ├── macros/
+- │ │ │ ├── models/
+- │ │ │ ├── seeds/
+- │ │ │ ├── sanpshots/
+- │ │ │ ├── tests/
+- │ │ └── dbt_project.yml
+- │ ├── Dockerfile # Configuração Docker
+- │ └── LEIAME.txt
+- └── Arquitetura-Solucao.png # Arquitetura do projeto
 
 
 ---
